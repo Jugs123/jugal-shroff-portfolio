@@ -118,8 +118,8 @@ body {
   background: var(--text-primary);
 }
 
-/* Hero */
-.hero {
+/* Intro */
+.intro {
   padding: 96px 0 72px;
 }
 
@@ -145,7 +145,7 @@ body {
   box-shadow: 0 0 10px var(--accent-emerald);
 }
 
-.hero-name {
+.intro-name {
   font-size: clamp(2.1rem, 4.5vw, 3.1rem);
   font-weight: 800;
   line-height: 1.15;
@@ -153,14 +153,14 @@ body {
   margin-bottom: 16px;
 }
 
-.hero-role {
+.intro-role {
   font-size: clamp(1.05rem, 2vw, 1.3rem);
   font-weight: 600;
   color: var(--text-primary);
   margin-bottom: 18px;
 }
 
-.hero-tagline {
+.intro-tagline {
   font-size: clamp(0.98rem, 1.6vw, 1.12rem);
   font-weight: 500;
   color: var(--text-secondary);
@@ -180,14 +180,14 @@ body {
   -webkit-text-fill-color: transparent;
 }
 
-.hero-subtitle {
+.intro-subtitle {
   font-size: 1.1rem;
   color: var(--text-secondary);
   max-width: 780px;
   margin-bottom: 32px;
 }
 
-.hero-actions {
+.intro-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
