@@ -1,4 +1,4 @@
-# Jugal Shroff — Portfolio
+# Jugal Shroff - Portfolio
 
 **Live Site:** [https://jugal-shroff-portfolio.netlify.app/](https://jugal-shroff-portfolio.netlify.app/)
 
@@ -8,7 +8,7 @@ Static portfolio website highlighting cybersecurity engineering experience, publ
 
 Cloudflare Pages works with **private** GitHub repositories and provides a `*.pages.dev` URL that previews cleanly on LinkedIn and GitHub.
 
-### Option 1: Connect to Git (Recommended — Auto-deploys on push)
+### Option 1: Connect to Git (Recommended - Auto-deploys on push)
 1. Go to [dash.cloudflare.com](https://dash.cloudflare.com) → **Workers & Pages** → **Create** (or **Create an application**).
 2. Connect GitHub and select **`Jugs123/jugal-shroff-portfolio`** (works even if the repo is private).
 3. On the **Set up your application** screen:
