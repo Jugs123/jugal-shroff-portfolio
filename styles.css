@@ -476,7 +476,7 @@ body {
   color: var(--text-secondary);
 }
 
-.feature-item strong {
+.feature-item > strong:first-child {
   color: var(--text-primary);
   display: block;
   margin-bottom: 4px;

@@ -1,5 +1,7 @@
 # Jugal Shroff — Portfolio
 
+**Live Site:** [https://jugal-shroff-portfolio.netlify.app/](https://jugal-shroff-portfolio.netlify.app/)
+
 Static portfolio website highlighting cybersecurity engineering experience, published AI security research papers (with PDFs), BinSight, certifications, and contact details.
 
 ## Deploy to Cloudflare Pages (`*.pages.dev`)
