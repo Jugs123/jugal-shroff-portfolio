@@ -498,6 +498,54 @@ body {
   margin-bottom: 4px;
 }
 
+/* BinSight differentiation block */
+.differentiation-block {
+  margin-top: 28px;
+  margin-bottom: 24px;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 22px;
+}
+
+.diff-heading {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+  letter-spacing: 0.02em;
+}
+
+.diff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.diff-item {
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.diff-item {
+  background: rgba(88, 166, 255, 0.04);
+  border: 1px solid rgba(88, 166, 255, 0.14);
+}
+
+.diff-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: #58a6ff;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.diff-item p {
+  margin: 0;
+  line-height: 1.55;
+}
+
 /* Publications */
 .publications-grid {
   display: grid;
