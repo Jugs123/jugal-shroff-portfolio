@@ -436,15 +436,16 @@ body {
   color: var(--text-primary);
 }
 
-/* BinSight Logo */
-.binsight-logo-wrap {
+/* MALCITI Logo */
+.malciti-logo-wrap {
   margin-bottom: 28px;
   border-radius: 12px;
   overflow: hidden;
-  border: 1px solid rgba(88, 166, 255, 0.15);
+  border: 1px solid rgba(20, 184, 166, 0.28);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
 }
 
-.binsight-logo-svg {
+.malciti-logo-svg {
   width: 100%;
   height: auto;
   display: block;
@@ -498,7 +499,7 @@ body {
   margin-bottom: 4px;
 }
 
-/* BinSight differentiation block */
+/* MALCITI differentiation block */
 .differentiation-block {
   margin-top: 28px;
   margin-bottom: 24px;

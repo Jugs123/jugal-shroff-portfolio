@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jugal Shroff | Senior Software Engineer - Cybersecurity & AI Security</title>
-  <meta name="description" content="Portfolio of Jugal Shroff - Senior Software Engineer in Cybersecurity at Trellix, MS in Cyber Security Engineering (4.0 GPA), Published AI Security Researcher, and Creator of BinSight." />
+  <meta name="description" content="Portfolio of Jugal Shroff - Senior Software Engineer in Cybersecurity at Trellix, MS in Cyber Security Engineering (4.0 GPA), Published AI Security Researcher, and Creator of MALCITI." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -54,7 +54,7 @@
 
         <div class="intro-actions">
           <a href="#publications" class="btn btn-primary">View Research Papers</a>
-          <a href="#projects" class="btn btn-secondary">Explore BinSight</a>
+          <a href="#projects" class="btn btn-secondary">Explore MALCITI</a>
           <a href="https://www.linkedin.com/in/jugalshroff" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn &nearr;</a>
           <a href="mailto:jugal.shroff123@gmail.com" class="btn btn-ghost">jugal.shroff123@gmail.com</a>
         </div>
@@ -227,112 +227,99 @@
         </div>
 
         <div class="project-showcase">
-          <!-- BinSight Logo Banner -->
-          <div class="binsight-logo-wrap">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" class="binsight-logo-svg">
+          <!-- MALCITI Logo Banner -->
+          <div class="malciti-logo-wrap">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" class="malciti-logo-svg" role="img" aria-label="MALCITI: Malware &amp; Cyber Intelligence for Threat Investigation">
               <defs>
-                <radialGradient id="bs-bg" cx="50%" cy="50%" r="70%">
-                  <stop offset="0%" stop-color="#0d1f35"/><stop offset="100%" stop-color="#060a0f"/>
-                </radialGradient>
-                <radialGradient id="bs-eyeglow" cx="50%" cy="50%" r="50%">
-                  <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.3"/><stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
-                </radialGradient>
-                <radialGradient id="bs-iris" cx="50%" cy="50%" r="50%">
-                  <stop offset="0%" stop-color="#1a3a5c"/><stop offset="60%" stop-color="#0d2240"/><stop offset="100%" stop-color="#091929"/>
-                </radialGradient>
-                <radialGradient id="bs-pupil" cx="40%" cy="38%" r="60%">
-                  <stop offset="0%" stop-color="#1e4a7a"/><stop offset="100%" stop-color="#020c14"/>
-                </radialGradient>
-                <linearGradient id="bs-scan" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#3fb950" stop-opacity="0"/>
-                  <stop offset="40%" stop-color="#3fb950" stop-opacity="0.9"/>
-                  <stop offset="60%" stop-color="#3fb950" stop-opacity="0.9"/>
-                  <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+                <linearGradient id="mc-banner-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0b1f22"/>
+                  <stop offset="55%" stop-color="#071216"/>
+                  <stop offset="100%" stop-color="#050b0d"/>
                 </linearGradient>
-                <linearGradient id="bs-word" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#58a6ff"/><stop offset="100%" stop-color="#79c0ff"/>
+                <linearGradient id="mc-edge" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#10b981"/>
+                  <stop offset="55%" stop-color="#14b8a6"/>
+                  <stop offset="100%" stop-color="#06b6d4"/>
                 </linearGradient>
-                <filter id="bs-glow" x="-40%" y="-40%" width="180%" height="180%">
-                  <feGaussianBlur stdDeviation="6" result="blur"/>
-                  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-                </filter>
-                <filter id="bs-tglow" x="-20%" y="-60%" width="140%" height="220%">
+                <radialGradient id="mc-radar" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#10b981" stop-opacity="0.34"/>
+                  <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+                </radialGradient>
+                <pattern id="mc-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+                  <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#14b8a6" stroke-width="0.6" stroke-opacity="0.1"/>
+                </pattern>
+                <filter id="mc-glow" x="-40%" y="-40%" width="180%" height="180%">
                   <feGaussianBlur stdDeviation="4" result="blur"/>
                   <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
                 </filter>
               </defs>
 
-              <rect width="800" height="200" fill="url(#bs-bg)" rx="10"/>
+              <rect width="800" height="200" fill="url(#mc-banner-bg)" rx="10"/>
+              <rect width="800" height="200" fill="url(#mc-grid)" rx="10"/>
+              <circle cx="165" cy="100" r="88" fill="url(#mc-radar)"/>
 
-              <!-- Eye centered at 160, 100 -->
-              <ellipse cx="160" cy="100" rx="110" ry="65" fill="url(#bs-eyeglow)" filter="url(#bs-glow)"/>
-              <path d="M 50 100 Q 105 36 160 34 Q 215 36 270 100 Q 215 164 160 164 Q 105 164 50 100 Z"
-                    fill="#081628" stroke="#1e4a7a" stroke-width="1.5"/>
-              <ellipse cx="160" cy="100" rx="52" ry="52" fill="url(#bs-iris)"/>
-              <ellipse cx="160" cy="100" rx="52" ry="52" fill="none" stroke="#1a4a80" stroke-width="1" stroke-dasharray="3 2"/>
-              <ellipse cx="160" cy="100" rx="27" ry="27" fill="url(#bs-pupil)"/>
-              <ellipse cx="160" cy="100" rx="12" ry="12" fill="#030810"/>
-              <ellipse cx="154" cy="93" rx="4.5" ry="3" fill="#58a6ff" opacity="0.65"/>
-              <rect x="48" y="98" width="224" height="2" fill="url(#bs-scan)" filter="url(#bs-glow)" opacity="0.9"/>
-              <path d="M 50 100 Q 105 36 160 34 Q 215 36 270 100" fill="none" stroke="#2d6ea8" stroke-width="1.5"/>
-              <path d="M 50 100 Q 105 164 160 164 Q 215 164 270 100" fill="none" stroke="#154a7a" stroke-width="1"/>
-
-              <!-- BinSight wordmark -->
-              <g filter="url(#bs-tglow)">
-                <text x="530" y="88" font-family="'Segoe UI',system-ui,sans-serif" font-size="62" font-weight="800"
-                      text-anchor="middle" letter-spacing="-1" fill="url(#bs-word)">BinSight</text>
+              <!-- Hexagonal shield + M monogram -->
+              <g transform="translate(95,30) scale(2.9)">
+                <polygon points="24,2.5 43,13.25 43,34.75 24,45.5 5,34.75 5,13.25" fill="#061417" stroke="url(#mc-edge)" stroke-width="1.6"/>
+                <circle cx="24" cy="24" r="13" fill="none" stroke="#14b8a6" stroke-width="0.7" stroke-opacity="0.5" stroke-dasharray="3.5 2.5"/>
+                <polyline points="14,32 14,17.5 24,26.5 34,17.5 34,32" fill="none" stroke="url(#mc-edge)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#mc-glow)"/>
+                <line x1="24" y1="6" x2="24" y2="10.2" stroke="#2dd4bf" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="24" y1="37.8" x2="24" y2="42" stroke="#2dd4bf" stroke-width="1.1" stroke-linecap="round"/>
+                <circle cx="24" cy="14.5" r="2.1" fill="#34d399"/>
               </g>
 
-              <!-- Malware Intelligence tagline -->
-              <text x="530" y="128" font-family="'Segoe UI',system-ui,sans-serif" font-size="16" font-weight="500"
-                    text-anchor="middle" letter-spacing="5" fill="#c084fc">MALWARE INTELLIGENCE</text>
+              <!-- MALCITI wordmark -->
+              <text x="515" y="96" font-family="'Segoe UI',system-ui,sans-serif" font-size="68" font-weight="800"
+                    text-anchor="middle" letter-spacing="8" fill="url(#mc-edge)">MALCITI</text>
+              <text x="515" y="132" font-family="'Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="600"
+                    text-anchor="middle" letter-spacing="2.4" fill="#7dd3c8">MALWARE &amp; CYBER INTELLIGENCE FOR THREAT INVESTIGATION</text>
             </svg>
           </div>
 
           <div class="project-info">
-            <div class="project-badge">MALWARE INTELLIGENCE &amp; MCP</div>
-            <h3>BinSight: Static Malware Analysis &amp; Threat Intelligence Platform</h3>
+            <div class="project-badge">MALWARE &amp; CYBER INTELLIGENCE &bull; MCP</div>
+            <h3>MALCITI: Malware &amp; Cyber Intelligence for Threat Investigation</h3>
             <p class="project-summary">
-              Built for rapid malware triage without detonation - BinSight is an automated static PE analysis platform, MCP Server, and REST API that transforms raw Windows binaries (<code>.exe</code>, <code>.dll</code>, <code>.sys</code>) into actionable threat intelligence in seconds. Zero execution. Total visibility.
+              Built for rapid malware triage without detonation, MALCITI is a static binary analysis platform, MCP Server, and REST API that transforms Windows PE (<code>.exe</code>, <code>.dll</code>, <code>.sys</code>) and Linux ELF (executables, <code>.so</code>, <code>.ko</code>) binaries into actionable threat intelligence in seconds. Zero execution. Total visibility.
             </p>
             <div class="project-features">
               <div class="feature-item">
-                <strong>Static PE Triage &amp; Risk Scoring (0&ndash;100):</strong> Computes <code>MD5</code>, <code>SHA-1</code>, <code>SHA-256</code>, <code>Imphash</code>, and <code>SSDEEP</code> fuzzy hashes; detects packers (<code>UPX</code>, <code>VMProtect</code>, <code>Themida</code>), high-entropy / <code>RWX</code> sections, and security mitigations (<code>ASLR</code>, <code>DEP</code>, <code>CFG</code>, <code>TLS Callbacks</code>). Includes a built-in <strong>UPX unpacker</strong> and <strong>disassembler</strong> view.
+                <strong>Windows PE &amp; Linux ELF Triage (0&ndash;100 Risk Score):</strong> Computes <code>MD5</code>, <code>SHA-1</code>, <code>SHA-256</code>, <code>Imphash</code>, and <code>SSDEEP</code> hashes; detects packers (<code>UPX</code>, <code>VMProtect</code>, <code>Themida</code>), high-entropy / <code>RWX</code> sections, and mitigations (<code>ASLR</code>, <code>DEP</code>, <code>CFG</code>, <code>NX</code>, <code>PIE</code>, <code>RELRO</code>, Stack Canary). Includes a <strong>UPX unpacker</strong>, <strong>.NET C# decompiler</strong>, and <strong>native disassembler</strong>.
               </div>
               <div class="feature-item">
-                <strong>Suspicious API, MITRE ATT&amp;CK &amp; IOC Extraction:</strong> Maps suspicious Windows APIs (process injection, hollowing, anti-debug, C2) to <strong>MITRE ATT&amp;CK TTPs</strong>; extracts URLs, IPs, Registry keys, PDB paths, network artifacts, and TLS callbacks.
+                <strong><code>capa</code> Capabilities, MITRE ATT&amp;CK &amp; MBC:</strong> Built-in Mandiant <code>capa</code>-compatible capability engine with <strong>Table</strong> and <strong>CLI (<code>capa -v</code>)</strong> views, ATT&amp;CK &amp; MBC mappings, evidence search, and JSON/TXT downloads. Detects Linux double-extortion ransomware signals (OpenSSL crypto, <code>libcurl</code> FTP exfil, Tor <code>.onion</code>, PEM keys, extortion strings) with deduplicated versioned symbols.
               </div>
               <div class="feature-item">
-                <strong>AI Verdict &amp; Rule Generation:</strong> OpenRouter LLM integration for Markdown threat verdicts; auto-generates <strong>YARA rules</strong> and <strong>Suricata rules</strong> from extracted indicators. Styled Executive PDF and JSON report exports included.
+                <strong>Ask AI Analyst Chat &amp; GenAI Verdicts:</strong> Floating bottom-right <strong>Ask AI</strong> assistant with multi-turn Q&amp;A, full-screen view, and background Web Worker execution so closing the drawer or switching tabs never interrupts analysis. Powered by OpenRouter (<code>openrouter/free</code> auto-router + live model catalog) and grounded in static facts, <code>capa</code>, and MITRE ATT&amp;CK.
               </div>
               <div class="feature-item">
-                <strong>VirusTotal &amp; Entropy Analysis:</strong> 1-click VirusTotal v3 lookups, per-section entropy analysis with visual indicators, Rich PE header parsing, digital signature verification, and import hash fingerprinting.
+                <strong>Detection Engineering &amp; Threat Intel:</strong> Auto-generates format-aware <strong>YARA</strong> (PE &amp; ELF) and <strong>Suricata</strong> rules from extracted indicators, plus 1-click <strong>VirusTotal v3</strong> hash lookups and styled Executive PDF &amp; JSON report exports.
               </div>
               <div class="feature-item">
-                <strong>MCP Server for AI Agents:</strong> Plug-and-play Model Context Protocol server lets AI assistants autonomously dissect PE binaries, inspect imports and strings, query VirusTotal, and generate threat verdicts over <code>stdio</code> or Streamable HTTP.
+                <strong>19-Tool Native MCP Server for AI Agents:</strong> Model Context Protocol server lets AI assistants dissect PE/ELF binaries, query indicators/IOCs/imports, unpack UPX, generate YARA/Suricata rules, and fetch AI verdicts over <code>stdio</code> or Streamable HTTP.
               </div>
               <div class="feature-item">
-                <strong>Auth-First &amp; TOTP 2FA:</strong> Enforces strong passwords, QR-based Authenticator App 2FA, and encrypted at-rest storage for personal VirusTotal &amp; OpenRouter API keys.
+                <strong>Auth-First, 2FA &amp; Privacy:</strong> Enforces strong passwords, TOTP Authenticator App 2FA, Fernet-encrypted per-user API keys, scoped revocable MCP tokens, and zero client-side report caching, with a fully responsive mobile UI.
               </div>
             </div>
             <div class="differentiation-block">
-              <h4 class="diff-heading">What sets BinSight apart</h4>
+              <h4 class="diff-heading">What sets MALCITI apart</h4>
               <div class="diff-grid">
                 <div class="diff-item">
-                  <span class="diff-label">Zero Execution. Zero Risk.</span>
-                  <p>Fully static analysis - no binary is ever run, detonated, or sent to a third-party cloud. Sensitive and proprietary samples stay entirely within your infrastructure.</p>
+                  <span class="diff-label">Cross-Platform Zero Execution</span>
+                  <p>Analyzes both Windows PE and Linux ELF binaries purely statically: no binary is ever executed or detonated, keeping sensitive samples safe.</p>
                 </div>
                 <div class="diff-item">
                   <span class="diff-label">One Platform, Full Pipeline</span>
-                  <p>Most tools answer one question. BinSight covers the entire triage pipeline in a single workflow: hashing, packer detection, entropy, MITRE ATT&amp;CK mapping, IOC extraction, AI verdict, and automatic YARA &amp; Suricata rule generation.</p>
+                  <p>Covers the complete triage workflow in one portal: hashing, unpacking, disassembly, <code>capa</code> &amp; MITRE ATT&amp;CK mapping, IOC extraction, VirusTotal, AI verdicts, and YARA/Suricata rules.</p>
                 </div>
                 <div class="diff-item">
-                  <span class="diff-label">AI-Native &amp; Agent-Ready</span>
-                  <p>Built-in OpenRouter LLM integration generates structured threat verdicts from raw PE artifacts. The MCP server exposes every analysis capability to AI agents - enabling fully autonomous malware triage pipelines.</p>
+                  <span class="diff-label">Interactive AI &amp; Agent-Ready</span>
+                  <p>Combine structured OpenRouter verdicts with the interactive Ask AI analyst chat drawer and a 19-tool MCP server for autonomous triage workflows.</p>
                 </div>
                 <div class="diff-item">
                   <span class="diff-label">Analyst-First, Not Expert-Only</span>
-                  <p>Delivers an actionable, structured threat report in seconds - no reverse engineering experience required. Risk scores, verdicts, and MITRE mappings are human-readable out of the box.</p>
+                  <p>Delivers readable risk scores, ATT&amp;CK/MBC tables, and executive reports in seconds on desktop or mobile, no reverse engineering background required.</p>
                 </div>
               </div>
             </div>
@@ -537,7 +524,7 @@
       <div class="footer-links">
         <a href="mailto:jugal.shroff123@gmail.com">jugal.shroff123@gmail.com</a>
         <a href="https://www.linkedin.com/in/jugalshroff" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://binsight-analyzer.onrender.com/" target="_blank" rel="noopener noreferrer">BinSight</a>
+        <a href="https://malciti-intelligence.onrender.com/" target="_blank" rel="noopener noreferrer">MALCITI</a>
       </div>
     </div>
   </footer>
