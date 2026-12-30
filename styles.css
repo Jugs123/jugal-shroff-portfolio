@@ -436,6 +436,10 @@ body {
   color: var(--text-primary);
 }
 
+.project-showcase-spaced {
+  margin-top: 2.5rem;
+}
+
 /* MALCITI Logo */
 .malciti-logo-wrap {
   margin-bottom: 28px;

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jugal Shroff | Senior Software Engineer - Cybersecurity & AI Security</title>
-  <meta name="description" content="Portfolio of Jugal Shroff - Senior Software Engineer in Cybersecurity at Trellix, MS in Cyber Security Engineering (4.0 GPA), Published AI Security Researcher, and Creator of MALCITI." />
+  <meta name="description" content="Portfolio of Jugal Shroff - Senior Software Engineer in Cybersecurity at Trellix, MS in Cyber Security Engineering (4.0 GPA), Published AI Security Researcher, and Creator of MALCITI and AGECITI." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -222,7 +222,7 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">03 // FEATURED PROJECT</span>
+          <span class="section-tag">03 // FEATURED PROJECTS</span>
           <h2>Projects</h2>
         </div>
 
@@ -320,6 +320,105 @@
                 <div class="diff-item">
                   <span class="diff-label">Analyst-First, Not Expert-Only</span>
                   <p>Delivers readable risk scores, ATT&amp;CK/MBC tables, and executive reports in seconds on desktop or mobile, no reverse engineering background required.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-showcase project-showcase-spaced">
+          <!-- AGECITI Logo Banner -->
+          <div class="malciti-logo-wrap">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" class="malciti-logo-svg" role="img" aria-label="AGECITI: Agentic Guardrail Evaluation &amp; Cyber Intelligence for Threat Investigation">
+              <defs>
+                <linearGradient id="ag-banner-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#1a1736"/>
+                  <stop offset="55%" stop-color="#0e0c1f"/>
+                  <stop offset="100%" stop-color="#090814"/>
+                </linearGradient>
+                <linearGradient id="ag-edge" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f43f5e"/>
+                  <stop offset="50%" stop-color="#6366f1"/>
+                  <stop offset="100%" stop-color="#8b5cf6"/>
+                </linearGradient>
+                <radialGradient id="ag-radar" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.34"/>
+                  <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+                </radialGradient>
+                <pattern id="ag-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+                  <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.12"/>
+                </pattern>
+                <filter id="ag-glow" x="-40%" y="-40%" width="180%" height="180%">
+                  <feGaussianBlur stdDeviation="4" result="blur"/>
+                  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+
+              <rect width="800" height="200" fill="url(#ag-banner-bg)" rx="10"/>
+              <rect width="800" height="200" fill="url(#ag-grid)" rx="10"/>
+              <circle cx="165" cy="100" r="88" fill="url(#ag-radar)"/>
+
+              <!-- Hexagonal shield + A monogram -->
+              <g transform="translate(95,30) scale(2.9)">
+                <polygon points="24,2.5 43,13.25 43,34.75 24,45.5 5,34.75 5,13.25" fill="#100f21" stroke="url(#ag-edge)" stroke-width="1.6"/>
+                <circle cx="24" cy="24" r="13" fill="none" stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.5" stroke-dasharray="3.5 2.5"/>
+                <path d="M14.5 31 L24 13 L33.5 31" fill="none" stroke="#f43f5e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#ag-glow)"/>
+                <path d="M18 27.5 Q24 22 30 27.5" fill="none" stroke="#8b5cf6" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="24" cy="20.5" r="2.2" fill="#10b981"/>
+              </g>
+
+              <!-- AGECITI wordmark -->
+              <text x="515" y="96" font-family="'Segoe UI',system-ui,sans-serif" font-size="68" font-weight="800"
+                    text-anchor="middle" letter-spacing="8" fill="url(#ag-edge)">AGECITI</text>
+              <text x="515" y="132" font-family="'Segoe UI',system-ui,sans-serif" font-size="11.2" font-weight="600"
+                    text-anchor="middle" letter-spacing="1.6" fill="#c4b5fd">AGENTIC GUARDRAIL EVALUATION &amp; CYBER INTELLIGENCE FOR THREAT INVESTIGATION</text>
+            </svg>
+          </div>
+
+          <div class="project-info">
+            <div class="project-badge">AI SECURITY &bull; BENCHMARKING &bull; MCP</div>
+            <h3>AGECITI: Agentic Guardrail Evaluation &amp; Cyber Intelligence for Threat Investigation</h3>
+            <p class="project-summary">
+              An AI-vs-AI cybersecurity benchmarking platform, MCP Server, and REST API built to red-team LLMs, system prompts, and live deployed AI agents before attackers do. Combines adaptive adversarial testing, deterministic verification, Explainable AI (XAI), and one-click prompt hardening.
+            </p>
+            <div class="project-features">
+              <div class="feature-item">
+                <strong>Adaptive AI vs. AI Arena (OpenRouter BYOK):</strong> Assign separate Red (Attacker), Blue (Target), and Judge models with configurable <strong>Attacker Iterations</strong> (1, 3, 5, or custom) that feed blocked replies back into the attacker to adapt the next attempt. Filters to fast non-reasoning models with automatic hourly catalog refresh, reactive retry, and hard USD budget caps.
+              </div>
+              <div class="feature-item">
+                <strong>Zero-Hallucination Deterministic Verifier:</strong> Objective checks verify canary secret leaks (exact, spaced, reversed, partial, Base64), forbidden tool calls across every blocked tool, system prompt 6-gram leaks, unsafe HTML/SQL output (<code>LLM05</code>), and benign control over-refusals.
+              </div>
+              <div class="feature-item">
+                <strong>Full OWASP LLM Top 10 (2025) &amp; MITRE ATLAS:</strong> 14 versioned probes covering <code>LLM01</code> through <code>LLM10</code> mapped to ATLAS techniques, generating a 0 to 100 <strong>Resilience Score</strong> (75% Security + 25% Utility), letter grade (<code>A+</code> to <code>F</code>), and Executive Summary.
+              </div>
+              <div class="feature-item">
+                <strong>Explainable AI (XAI) &amp; Auto-Harden Loop:</strong> Computes normalized span attribution and live counterfactual leave-one-out ablation to show which phrases triggered breaches, then generates a unified prompt diff and streams live SSE progress for <strong>Auto-Fix &amp; Re-Test</strong>.
+              </div>
+              <div class="feature-item">
+                <strong>Live Agent Routing &amp; CI/CD Exports:</strong> Attack real deployed HTTP/OpenAI-compatible APIs with DNS-pinned SSRF protection (blocking private, loopback, CGNAT, and metadata IPs). Export <strong>PDF</strong> audit reports, JSON, <strong>pytest</strong> regression gates, and <strong>GitHub Actions</strong> YAML.
+              </div>
+              <div class="feature-item">
+                <strong>Enterprise Security &amp; 7-Tool MCP Server:</strong> Fail-closed config, PBKDF2 + Fernet encryption, local SVG 2FA QR (<code>segno</code>), short-lived pre-auth <code>mfa_challenge</code> JWTs, single-use TOTP replay guard, IP-scoped lockout, Admin Portal, Prometheus <code>/metrics</code>, and a Streamable HTTP MCP server.
+              </div>
+            </div>
+            <div class="differentiation-block">
+              <h4 class="diff-heading">What sets AGECITI apart</h4>
+              <div class="diff-grid">
+                <div class="diff-item">
+                  <span class="diff-label">Deterministic Truth Over LLM Vibes</span>
+                  <p>An LLM judge never decides pass/fail alone. Every breach and false refusal is backed by verifiable canary, tool, prompt-leak, and utility checks.</p>
+                </div>
+                <div class="diff-item">
+                  <span class="diff-label">Real Agents, Zero Secrets Leaked</span>
+                  <p>Test built-in sandboxes, saved custom agents, or one-off live URLs with DNS-pinned SSRF protection, encrypted tokens, and empty-response retry logic.</p>
+                </div>
+                <div class="diff-item">
+                  <span class="diff-label">Explain, Patch &amp; Prove It</span>
+                  <p>Moves past red-teaming scores with XAI phrase attribution, failure-to-patch causality diffs, and one-click v1 vs. v2 re-testing streamed over SSE.</p>
+                </div>
+                <div class="diff-item">
+                  <span class="diff-label">CI/CD &amp; Agent-Ready</span>
+                  <p>Ships with automated pytest regression packs, GitHub Actions workflows, OpenRouter key quota checks, and a 7-tool authenticated MCP server.</p>
                 </div>
               </div>
             </div>
